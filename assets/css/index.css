@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #FECCCC;
+}
+
+.logo{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 256px;
+  height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 100;
+}
+
+nav a {
+  color: rgb(18, 17, 17);
+  text-decoration: none;
+}
+
+h1{
+  font-family: 'Imperial Script', 'Regular';
+  width: 331px;
+  height: 42px;
+  color: black;
+}
+
+.bloc{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  color: gray/black;
+}
