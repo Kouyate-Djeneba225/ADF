@@ -35,4 +35,9 @@ h1{
 .bloc{
   font-family: 'Iosevka Charon Mono', 'Regular';
   color: gray/black;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  max-width: 70%;
+  text-align: center;
 }
