@@ -1,12 +1,192 @@
+
+/* HEADER PRINCIPAL */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    height: var(--hauteur-header);
+
+    padding: 0 var(--espace-lg);
+    box-sizing: border-box;
+
+    background-color: var(--couleur-fond);
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* Partie gauche du header */
+
+.header-left {
+    display: flex;
+    align-items: center;
+    height: var(--hauteur-header);
+    width: 225px;
+    flex-shrink: 0;
+    background-color: #f3c5c8;
+    position: relative;
+    right: 30px;
+}
+/* Logo et texte */
+
 .logo {
-    position: fixed;
-  top: 0;
-  left: 0;
-  width: 256px;
-  height: 100vh;
-  padding: 24px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+}
+
+/* Image du logo */
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Texte Welcome to ADF */
+
+.logo-title {
+    font-family: 'Imperial Script', cursive;
+    font-style: italic;
+    font-size: 25px;
+    font-weight: normal;
+    white-space: nowrap;
+    margin: 0;
+    color: var(--couleur-texte);
+   
+}
+/* TITRE DE LA PAGE */
+
+
+.page-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.page-title h2 {
+    font-size: 18px;
+    margin: 0;
+    color: var(--couleur-texte);
+}
+
+.page-title p {
+    font-size: 11px;
+    margin: 3px 0 0;
+    color: var(--couleur-texte);
+}
+
+
+/* PARTIE DROITE DU HEADER */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-md);
+}
+
+/* BARRE DE RECHERCHE */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+
+    background-color: var(--couleur-fond2);
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    padding: 5px 10px;
+
+    width: 280px;
+    height: 35px;
+    box-sizing: border-box;
+}
+
+.search-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+}
+
+/* ICÔNES : NOTIFICATIONS */
+
+.cloche {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+}
+
+.cloche button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    background-color: var(--couleur-fond2);
+    cursor: pointer;
+}
+.langue button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    background-color: var(--couleur-fond2);
+    cursor: pointer;
+}
+.notification-icon,
+.langue-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+
+/* ============================= */
+/* CORPS DE LA PAGE */
+/* ============================= */
+
+body {
+    margin: 0;
+    background: var(--couleur-principale);
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* BARRE LATERALE */
+/* ============================= */
+
+.sidebar {
+    width: var(--largeur-sidebar);
+}
+
+.main-content {
+    padding: var(--espace-lg);
 }
