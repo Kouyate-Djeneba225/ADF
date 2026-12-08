@@ -1,0 +1,92 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #FECCCC;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  height: 80px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.bloc {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 92px;
+  margin-left: 123px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  width: 470px;
+  height: 30px;
+  margin-left: 61px;
+  padding: 0 41px;
+  background: #E0BDDC;
+  border: 1px solid black;
+  border-radius: 20px;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Iosevka Charon Mono', monospace;
+  font-size: 20px;
+}
+
+.search img { 
+  width: 30px;
+}
+
+.language {
+    position: fixed;
+    left: 780px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  padding: 1px 30px;
+}
+
+.icons img { 
+  width: 30px;
+}
+
+.icons .connexion {
+  width: 27px;
+  background: #b497d9;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+h1{
+  display: flex;
+  font-weight: 200;
+  font-size: 100px;
+  text-align: center;
+  display: flex; 
+  justify-content: center;
+  align-items: center; 
+  font-family: 'Imperial Script', cursive;
+}
+
+.about{
+    font-family: 'Iosevka Charon Mono';
+    font-size: 80px;
+    display: flex; 
+    justify-content: left;
+    align-items: center; 
+}

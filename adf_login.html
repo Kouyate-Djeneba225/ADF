@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>log in </title>
+
+</head>
+<body>
+<main class="auth-container">
+    <section class="auth-card" aria-labelledby="login-title">
+        <h1 id="login-title">Welcome to ADF</h1>
+        <link rel="stylesheet" href="assets/css/style.css">
+
+        <form action="includes/actions/login_action.php" method="post">
+            <input type="email" name="email" aria-label="Adresse e-mail"
+                   placeholder="Email" autocomplete="username" required>
+
+            <input type="password" name="password" aria-label="Mot de passe"
+                   placeholder="Password" autocomplete="current-password" required>
+
+            <button type="submit">Log In</button>
+        </form>
+
+        <p>Don't you have an account?
+            <a href="adf_signup.html">Sign Up</a>
+        </p>
+    </section>
+</main>
+
+</body>
+</html>

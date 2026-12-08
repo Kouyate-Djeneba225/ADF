@@ -1,0 +1,12 @@
+.logo {
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 256px;
+  height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 100;
+}

@@ -1,0 +1,39 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.auth-card {
+      background-color: white;
+    max-width: 500px;
+     margin: 40px auto;
+     padding: 30px;
+    text-align: center;
+}
+
+.auth-card h1 {
+    font-family: "imperial";
+    margin-bottom: 40px;
+}
+
+.auth-card input,
+.auth-card button {
+      display: block;
+       width: 80%;
+    margin: 25px auto;
+    padding: 10px;
+     box-sizing: border-box;
+     background-color: #fff1f4;
+     border: 1px solid black;
+    border-radius: 6px;
+     font-size: 18px;
+     text-align: center;
+}
+
+.auth-card a {
+    background-color: #c3b9ff;
+     color: black;
+     padding: 5px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+}
