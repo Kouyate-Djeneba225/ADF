@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #FECCCC;
+  zoom: 25%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  height: 276px;
+}
+
+
+
+.logo {
+  width: 246px;
+}
+
+.grey{
+    background: rgb(238, 233, 233);
+    width: 4850px;
+    position:absolute;
+    right: 10px;
+    height: 250px;
+    position: absolute;
+    top: 0;
+}
+
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 451px;
+  height: 159px;
+  font-family: 'Iosevka Charon Mono', monospace;
+  font-size: 67px;
+  background: #b497d9;
+  border: 1px solid black;
+  border-radius: 20px;
+  z-index: 1;
+  margin: 30px;
+  position: absolute;
+  left: 720px;
+  top:60px;
+}
+
+.titre{
+    font-family: 'Inder';
+}
+
+aside nav a {
+  font-family: 'Inder';
+  text-decoration: none;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: black;
+}
+
+p{
+  position: absolute;
+  z-index: 1;
+  margin: 30px;
+  left: 700px;
+}
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 750px;
+  height: 2143px;
+  background-color: #DDA5A5;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  z-index: 100;
+  position: absolute;
+  top:255px;
+}
+
+.article{
+    width: 100px;
+}
