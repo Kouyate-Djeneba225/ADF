@@ -3,6 +3,7 @@
 body {
   margin: 0;
   background: #FECCCC;
+  zoom: 25%;
 }
 
 .header {
@@ -11,6 +12,8 @@ body {
   height: 276px;
   padding: 0 61px;
 }
+
+
 
 .logo {
   width: 246px;
