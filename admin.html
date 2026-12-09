@@ -1,57 +1,99 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administration-ADF</title>
-    
+
+    <title>Administration - ADF</title>
+
+    <!-- Les variables doivent être chargées avant le CSS principal -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Jua&display=swap" rel="stylesheet">
+
 </head>
-<body class="admin">    
-<!-- l'entête -->
-    <header class="header-left">
+
+<body class="admin">
+
+    <!-- HEADER -->
+    <header class="header">
+
+            <!-- Partie gauche : logo et titre -->
+     <div class="header-left">
+        <!-- la disposition du logo et du titre -->
         <div class="logo">
-                <img src="assets/img/logo_adf-Photoroom.png" alt="logo adf"  >
-                <span class="titre"> Welcome to ADF</span>
+            <img class="logo-img" src="assets/img/logo_adf-Photoroom.png" alt="Logo ADF">
+            <h1 class="logo-title">Welcome to ADF</h1>
         </div>
+    </div>
+
         <!-- Titre de la page -->
         <div class="page-title">
-           <h2>Tableau de bord</h2>
-          <p>Vue générale de votre boutique</p>
+            <h2>Dashboard</h2>
+            <p>Overview of your store</p>
         </div>
-        <!-- Contenu de droite de l'entête -->
-        <div class="header-right">
-         <div class="search">
-             <img src="assets/img/Group 16.png" alt="search">
-             <input type="text" placeholder="Search for articles ...">
-         </div>
-         <div class="cloche">
-             <img src="assets/img/cloche-Photoroom 1.png" alt="cloche">
-             <img class="user-avatar" src="assets/img/images-Photoroom 2.png" alt="cloche">
-             
-         </div>
-        </div>
+
+        <!-- Partie droite : recherche et icônes -->
+     <!-- Partie droite : recherche et icônes -->
+<div class="header-right">
+
+    <!-- Icône de recherche -->
+    <img class="search-icon" src="assets/img/Group 16.png" alt="Recherche">
+
+    <!-- Barre de recherche -->
+    <div class="search-box">
+        <input type="text" placeholder="Search for articles ...">
+    </div>
+
+    <!-- Icône de notification -->
+    <div class="cloche">
+        <button class="cloche button" type="button" aria-label="Notifications">
+            <img class="notification-icon"src="assets/img/cloche-Photoroom 1.png"alt="Notifications">
+        </button>
+    </div>
+
+    <!-- Icône de langue -->
+    <div class="langue">
+        <button class="langue button" type="button" aria-label="Langue">
+            <img class="langue-icon" src="assets/img/images-Photoroom 2.png" alt="Langue">
+        </button>
+    </div>
+
+</div>
+
     </header>
-    <nav>
-    <nav>
-        <Ul>
-            <li><a href="index.html" title="aller à l'aceuil">Acceuil</a></li>
-           
-        </Ul>
- </nav>
- <!-- Barre latérale -->
-   <aside class="sidebar">
-        <ul>
-            <li><a href="#">Tableau de bord</a></li>
-            <li><a href="#">Produits</a></li>
-             <li><a href="#">Catégories</a></li>
-            <li><a href="#">Commandes</a></li>
-            <li><a href="#">Clients</a></li>
-            <li><a href="#">Gestion des stocks</a></li>
-            <li><a href="#">statistiques</a></li>
-            <li><a href="#">Paramètres</a></li>
-        </ul>
+
+
+    <!-- BARRE LATERALE -->
+    <aside class="sidebar">
+
+  <ul>
+    <li><a href="index.html">Dashboard</a></li>
+    <li><a href="gestion-produits.html">Products</a></li>
+    <li><a href="gestion-categories.html">Categories</a></li>
+    <li><a href="gestion-commandes.html">Orders</a></li>
+    <li><a href="gestion-clients.html">Customers</a></li>
+    <li><a href="gestion-stocks.html">Inventory Management</a></li>
+    <li><a href="statistiques.html">Statistics</a></li>
+    <li><a href="parametres.html">Settings</a></li>
+</ul>
     </aside>
-    <h1>Bonjour, Administrateur !</h1>
-    <p>Bienvenue dans votre espace de gestion. Retrouvez ici toutes les activités de votre boutique.</p>
+
+
+    <!-- CONTENU PRINCIPAL -->
+    <main class="main-content">
+
+       <h1>Hello, Administrator!</h1>
+
+        <p>
+           Welcome to your management dashboard. Find all your store's activities here.
+        </p>
+
+    </main>
+
 </body>
 </html>

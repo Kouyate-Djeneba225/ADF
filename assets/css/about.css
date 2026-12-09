@@ -49,7 +49,7 @@ body {
 }
 
 .language {
-    position: fixed;
+    position: absolute;
     left: 780px;
 }
 
@@ -84,9 +84,87 @@ h1{
 }
 
 .about{
-    font-family: 'Iosevka Charon Mono';
-    font-size: 80px;
-    display: flex; 
-    justify-content: left;
-    align-items: center; 
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex; 
+  justify-content: left;
+  align-items: center; 
+  font-size: 30px;
+  position: absolute;
+  left: 20px;
+}
+
+.legal{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex;
+  margin-top: 100px;
+  font-weight: 20px;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center; 
+}
+
+.partners{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex; 
+  justify-content: left;
+  align-items: center; 
+  font-size: 30px;
+  position: absolute;
+  left: 15px;
+}
+
+.name{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex;
+  margin-top: 100px;
+  font-weight: 20px;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center; 
+}
+
+.prv, .delivery, .contact {
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex;
+  margin-top: 100px;
+  font-weight: 20px;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center; 
+}
+
+.text{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex;
+  margin-top: 40px;
+  font-weight: 20px;
+  font-size: 30px;
+  text-align: center;
+  justify-content: center;
+  align-items: center; 
+}
+
+.contacta{
+  font-family: 'Iosevka Charon Mono', 'Regular';
+  display: flex; 
+  justify-content: left;
+  align-items: center; 
+  font-size: 30px;
+  position: absolute;
+  left: 20px;
+}
+
+.mail{
+  font-family: 'Imperial Script';
+  width: 200px;
+  font-size: 30px;
+  background: #DFE0FF;
+  border: 1px solid black;
+  border-radius: 5px;
+  position: absolute;
+  text-align: center;
+  left: 250px;
 }
