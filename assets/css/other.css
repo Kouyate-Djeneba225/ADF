@@ -171,17 +171,17 @@ nav{
   border-radius: 20px;
 }
 
-.table{
-  width: 100%;
-  border-collapse: collapse;
+
+.article{
+  display: flex;
+  grid-template-columns: repeat( 4, 1fr) ;
+  gap:var(--espace-md);
 }
 
-.reference{
-  margin: 30px;
-  text-align: center;
+.object .img{
+  display: block;
 }
 
-th, td{
-  padding: 10px;
-  text-align: center;
+.brand{
+  gap: var(--espace-md)
 }
