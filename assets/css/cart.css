@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--couleur-fond2);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 24px;
+}
+
+/* En-tête */
+
+.entete {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 1625px;
+    margin: auto;
+    padding: 20px;
+}
+
+.logo {
+    width: 90px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background-color: var(--couleur-input);
+    width: 60%;
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+    padding: 10px;
+}
+
+.search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background-color: transparent;
+    font: inherit;
+}
+
+.search img, .langue, .icones img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.icones {
+    display: flex;
+    gap: var(--espace-md);
+    margin-left: auto;
+}
+
+/* Position des deux parties */
+
+.panier {
+    display: grid;
+    grid-template-columns: 3fr 4fr;
+    gap: 100px;
+    width: 92%;
+    max-width: 1480px;
+    margin: 80px auto;
+    align-items: start;
+}
+
+/* Partie gauche */
+
+h1, .panier-vide, .sous-total {
+    background-color: var(--couleur-panier);
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+    padding: var(--espace-md);
+}
+
+h1 {
+    margin: 35px 0 0;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.panier-vide {
+    height: 240px;
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+}
+
+.sous-total {
+    margin-top: 75px;
+}
+
+/* Partie droite */
+
+.recapitulatif {
+    min-height: 1100px;
+    background-color: var(--couleur-recap);
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+    padding: 35px 20px;
+}
+
+.ligne {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.total {
+    margin-top: 90px;
+    font-size: 40px;
+}
+
+.total small {
+    font-size: 14px;
+}
+
+.total span:last-child {
+    font-size: 24px;
+}
+
+/* Bouton Order */
+
+button {
+    display: block;
+    width: 50%;
+    margin: 60px auto 35px;
+    padding: 15px;
+    background-color: var(--couleur-fond3);
+    color: black;
+    border: none;
+    border-radius: var(--arrondi-petit);
+    font: inherit;
+}
+
+/* Images des paiements */
+
+.paiements {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.paiements img {
+    width: 72px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Code promotionnel */
+
+.promo {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.promo input {
+    width: 90%;
+    padding: 20px;
+    background-color: var(--couleur-input);
+    border: none;
+    border-radius: var(--arrondi-petit);
+    font: inherit;
+}
+
+/* Adaptation aux petits écrans */
+
+@media (max-width: 1000px) {
+    body {
+        font-size: 16px;
+    }
+
+    .panier {
+        gap: 30px;
+        margin: 40px auto;
+    }
+
+    .recapitulatif {
+        min-height: 550px;
+    }
+
+    .panier-vide {
+        height: 120px;
+        margin-top: 60px;
+    }
+}
+
+@media (max-width: 700px) {
+    .panier {
+        grid-template-columns: 1fr;
+    }
+
+    .entete {
+        flex-wrap: wrap;
+    }
+}
