@@ -6,6 +6,9 @@
     --couleur-fond: #E3E3E3;
     --couleur-fond3:  #979AFF;
     --couleur-fond2:  #FECCCC;
+    --couleur-fond4:  #979AFF;
+    --couleur-texte2: #700d0d;
+    --couleur-texte3: hsl(0, 9%, 2%);
 
 
      /* Couleurs des statuts */
@@ -24,10 +27,15 @@
      /* extra-petit */
     --espace-xs: 5px;
     /* entre le logo et le titre */
-    --espace-sm: 0px; 
+    --espace-sm: 0px;
+    --espace-sm2: 25px; 
+    --espace-sm3: 10px;
+    /* espaces entre les images */
+    --espace-img: 300px;
 
     /* entre les éléments de la barre de navigation */
     --espace-md: 20px;
+    
     /* entre les sections de la page */
     --espace-lg: 30px;
 

@@ -1,0 +1,393 @@
+/* HEADER PRINCIPAL */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    height: var(--hauteur-header);
+
+    padding: 0 var(--espace-lg);
+    box-sizing: border-box;
+
+    background-color: var(--couleur-fond);
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* Partie gauche du header */
+
+.header-left {
+    display: flex;
+    align-items: center;
+    height: var(--hauteur-header);
+    width: 225px;
+    flex-shrink: 0;
+    background-color: #f3c5c8;
+    position: relative;
+    right: 30px;
+}
+/* Logo et texte */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+}
+
+/* Image du logo */
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* Texte Welcome to ADF */
+
+.logo-title {
+    font-family: 'Imperial Script', cursive;
+    font-style: italic;
+    font-size: 25px;
+    font-weight: normal;
+    white-space: nowrap;
+    margin: 0;
+    color: var(--couleur-texte);
+   
+}
+/* TITRE DE LA PAGE */
+
+
+.page-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.page-title h2 {
+    font-size: 18px;
+    margin: 0;
+    color: var(--couleur-texte);
+}
+
+.page-title p {
+    font-size: 11px;
+    margin: 3px 0 0;
+    color: var(--couleur-texte2);
+}
+
+
+/* PARTIE DROITE DU HEADER */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-md);
+}
+
+/* BARRE DE RECHERCHE */
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+
+    background-color: var(--couleur-fond3);
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    padding: 5px 10px;
+
+    width: 280px;
+    height: 35px;
+    box-sizing: border-box;
+}
+
+.search-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+}
+
+/* ICÔNES : NOTIFICATIONS */
+
+.cloche {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+}
+
+.cloche button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    background-color: var(--couleur-fond3);
+    cursor: pointer;
+}
+.langue button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    background-color: var(--couleur-fond3);
+    cursor: pointer;
+}
+.notification-icon,
+.langue-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* CORPS DE LA PAGE */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--couleur-principale);
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+/* ORGANISATION GENERALE */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    min-height: calc(100vh - var(--hauteur-header));
+    
+}
+
+/* BARRE LATERALE */
+
+.sidebar {
+    background-color: #e5a5a9;
+    padding: 25px 15px;
+    min-height: calc(100vh - var(--hauteur-header));
+    
+}
+
+.sidebar ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    padding: 8px;
+}
+
+.sidebar .logout {
+    margin-top: 60px;
+}
+/* la carte juste en bas du header de la page  */
+.card{
+    background-color: var(--couleur-fond);
+    padding: 12px;
+    border-radius: var(--arrondi-moyen);
+    box-shadow: var(--ombre);
+    min-width: 0;
+}
+/* CONTENU A DROITE */
+
+.main-content {
+    min-width: 0;
+    padding: 20px;
+    background-color: #ffd0d0;
+}
+/* message du haut */
+.message-haut {
+    
+    margin-bottom: 25px;
+}
+
+.message-haut h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.message-haut p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* la boite touts les produits */
+.number-product {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+
+    background-color: var(--couleur-fond3);
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    padding: 5px 10px;
+
+    width: 280px;
+    height: 35px;
+    box-sizing: border-box;
+}
+/* le texte à l'intérieur de la boite */
+.number-product input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+}
+/* le texte des genres */
+.products-toolbar {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+}
+
+.genre{
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm2);
+}
+.genre p{
+    font-size: 15px;
+    margin: 0;
+    color: var(--couleur-texte3);
+}
+
+/* BARRE DE RECHERCHE 2 */
+.search-box2 {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+
+    background-color: var(--couleur-fond3);
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    padding: 5px 10px;
+
+    width: 900px;
+    height: 35px;
+    box-sizing: border-box;
+}
+
+.search-icon {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.search-box2 input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+}
+
+.ajouter-produit {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-sm);
+
+    background-color: var(--couleur-fond3);
+
+    border: 1px solid var(--couleur-bordure);
+    border-radius: var(--arrondi-petit);
+
+    padding: 5px 10px;
+
+    width: 280px;
+    height: 35px;
+    box-sizing: border-box;
+    
+}
+.ajouter-produit button {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+    
+    
+}
+.ajouter-produit a{
+    text-decoration: none;
+    color: var(--couleur-texte3);
+}
+
+/* liste des produits */
+.product-info{
+    background-color: var(--couleur-fond4);
+    gap: var(--espace-md2);
+  
+}
+.produit img{
+    display: block;
+   
+   
+}
+
+
+.product-image3{
+    margin-left: var(--espace-img);
+    width: 140px;
+    height: 200px;
+}
+
+/* pour séprer les eux block (le blocs  de catégorie produit et le block de ajouter produit */
+
+.range-block{
+    display:flex;
+    
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+/* j'ai utilidé cette classe afin de pouvoir aligner les différentes cases pour la description des produits */
+.product-details{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--espace-md);
+}

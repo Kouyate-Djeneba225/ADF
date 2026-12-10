@@ -6,14 +6,296 @@
     <title>products</title>
      <!-- Les variables doivent être chargées avant le CSS principal -->
     <link rel="stylesheet" href="assets/css/variables.css">
-    <link rel="stylesheet" href="assets/css/admin.css">
+    <link rel="stylesheet" href="assets/css/product.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Jua&display=swap" rel="stylesheet">
 
 </head>
 <body class="products">
+<header class="header">
+    
+            <!-- Partie gauche : logo et titre -->
+     <div class="header-left">
+        <!-- la disposition du logo et du titre -->
+        <div class="logo">
+            <img class="logo-img" src="assets/img/logo_adf-Photoroom.png" alt="Logo ADF">
+            <h1 class="logo-title">Welcome to ADF</h1>
+        </div>
+    </div>
+     <!-- Titre de la page -->
+        <div class="page-title">
+            <h2>Gestion des produits</h2>
+            <p>Gérez le catalogue de votre boutique</p>
+        </div>
 
-    fertyuj
-</body>
-</html>
+              <!-- Partie droite : recherche et icônes -->
+     <!-- Partie droite : recherche et icônes -->
+<div class="header-right">
+
+    <!-- Icône de recherche -->
+    <img class="search-icon" src="assets/img/Group 16.png" alt="Recherche">
+
+    <!-- Barre de recherche -->
+    <div class="search-box">
+        <input type="text" placeholder="Search for articles ...">
+    </div>
+
+    <!-- Icône de notification -->
+    <div class="cloche">
+        <button class="cloche button" type="button" aria-label="Notifications">
+            <img class="notification-icon"src="assets/img/cloche-Photoroom 1.png"alt="Notifications">
+        </button>
+    </div>
+
+    <!-- Icône de langue -->
+    <div class="langue">
+        <button class="langue button" type="button" aria-label="Langue">
+            <img class="langue-icon" src="assets/img/images-Photoroom 2.png" alt="Langue">
+        </button>
+    </div>
+
+</div>
+</header>
+<div class="page-layout">
+<aside class="sidebar">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="gestion-produits.html">Products</a></li>
+            <li><a href="gestion-categories.html">Categories</a></li>
+            <li><a href="gestion-commandes.html">Orders</a></li>
+            <li><a href="gestion-clients.html">Customers</a></li>
+            <li><a href="gestion-stocks.html">Inventory Management</a></li>
+            <li><a href="statistiques.html">Statistics</a></li>
+            <li><a href="parametres.html">Settings</a></li>
+            <li class="logout"><a href="#">Déconnexion</a></li>
+        </ul>
+    </aside>
+
+
+<!-- contenu à droite de la barre latérale -->
+<main class="main-content">
+    <!-- le message du haut -->
+      <div class="cards">
+        <article class="card">
+            <div class="range-block">
+                <div>
+                        <h2>Catégories de produits</h2>
+                        <section class="message-haut">
+                            <h1>Gestion des produits</h1>
+                            <p>Retrouvez, ajoutez et gérez les vêtements de votre boutique.</p>
+                        </section>
+                        <!-- Barre d'outils pour la gestion des produits -->
+                        <div class="products-toolbar">
+                                <div class="number-product">
+                                    <input type="text" placeholder="Tous les produits">
+                                </div>
+                                <div class="genre">
+                                    <p>Autres</p>
+                                    <p>femmes</p>
+                                    <p>Hommes</p>
+                                </div>
+                        </div>
+                </div>
+                
+                <div class="ajouter-produit">
+                    <button class="ajouter-produit-button" type="button" aria-label="Ajouter un produit">
+                        <a href="ajout-produit.html">+Ajouter un produit</a>
+                    </button>      
+                </div>
+            </div>
+
+            <div class="search-box2">
+                <img class="search-icon" src="assets/img/Group 16.png" alt="Recherche">
+                <input type="text" placeholder="search for articles ...">
+                </div>
+
+           
+         </article>
+        </div>
+            <br><br><br>
+
+            <div class="product-details"> 
+                    <article class="produit">
+                        <img src="assets/img/image 11.png" alt="Produit 1">  
+                            <div class="product-info">
+                                <h3>Maison Velvet</h3>
+                                <p>Oslo Belted Trench Jacket in</p>
+                                <p>Cream </p>
+                                <p>49,99 €</p>
+                                <p>Catégorie:Femmes</p>
+                                
+                            </div>
+                    </article>
+                <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                
+                <article class="produit">
+                    <img  src="assets/img/Group 0.webp" alt="Produit 3">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                 <article class="produit">
+                    <img src="assets/img/Group 48.png" alt="Produit 2">  
+                        <div class="product-info">
+                            <h3>Maison Velvet</h3>
+                            <p>Oslo Belted Trench Jacket in</p>
+                            <p>Cream </p>
+                            <p>49,99 €</p>
+                            <p>Catégorie:Femmes</p>
+                            
+                        </div>
+                </article>
+                
+
+            </div>
+                    <!-- <div class="product-info">
+                        <h3>Maison Velvet</h3>
+                        <p>Oslo Belted Trench Jacket in</p>
+                        <p>Cream </p>
+                        <p>49,99 €</p>
+                        <p>Catégorie:Femmes</p>
+                        
+                    </div> -->
+
+                
+                    
+                    <!-- <div class="product-info">
+                        <h3>Produit 2</h3>
+                        <p>Description du produit 2</p>
+                    </div>
+                    
+                    <div class="product-info">
+                        <h3>Produit 3</h3>
+                        <p>Description du produit 3</p>
+                    </div>
+                 </div> -->
+
+            <!-- Liste des produits -->
+                <!-- <div class="product-item"> -->
+
+                    <!-- <img src="assets/img/image 11.png" alt="Produit 1">   -->
+                    <!-- <img class="product-image2" src="assets/img/Group 48.png" alt="Produit 2"> -->
+                    <!-- <img class="product-image3" src="assets/img/Group 27.png" alt="Produit 3"> -->
+
+                <!-- </div> -->
+              
+
+   
+    
+ </main>
+ </div>
