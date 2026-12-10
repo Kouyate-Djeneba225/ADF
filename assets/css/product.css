@@ -267,9 +267,10 @@ body {
     width: 280px;
     height: 35px;
     box-sizing: border-box;
+    
 }
 /* le texte à l'intérieur de la boite */
-.number-product input {
+.number-product p {
     width: 100%;
     border: none;
     outline: none;
@@ -287,11 +288,14 @@ body {
     display: flex;
     align-items: center;
     gap: var(--espace-sm2);
+    margin-left: 15px;
+    
 }
-.genre p{
+.genre button{
     font-size: 15px;
     margin: 0;
     color: var(--couleur-texte3);
+    background-color: var(--couleur-fond3);
 }
 
 /* BARRE DE RECHERCHE 2 */
@@ -310,6 +314,8 @@ body {
     width: 900px;
     height: 35px;
     box-sizing: border-box;
+    margin-top: 35px;
+    margin-left: 80px;
 }
 
 .search-icon {
@@ -330,6 +336,7 @@ body {
     display: flex;
     align-items: center;
     gap: var(--espace-sm);
+    margin-top: 35px;
 
     background-color: var(--couleur-fond3);
 

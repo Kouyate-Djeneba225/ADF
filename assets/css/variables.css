@@ -1,5 +1,5 @@
 :root {
-    /* Couleurs principales */
+    /*---- Couleurs principales ----*/
     --couleur-principale:  hsl(357, 55%, 77%);
     --couleur-texte: #333333;
     --couleur-bordure: #eeeeee;
@@ -9,6 +9,10 @@
     --couleur-fond4:  #979AFF;
     --couleur-texte2: #700d0d;
     --couleur-texte3: hsl(0, 9%, 2%);
+    --couleur-recap: #f1cedb;
+    --couleur-input: #e4cbe9;
+    --couleur-bordure: #b77c88;
+    --couleur-panier: #f8acb8;
 
 
      /* Couleurs des statuts */
@@ -23,8 +27,8 @@
     --largeur-sidebar: 250px;
 
     
-      /* Espacements */
-     /* extra-petit */
+      /*-- Espacements */
+     /*-- extra-petit */
     --espace-xs: 5px;
     /* entre le logo et le titre */
     --espace-sm: 0px;

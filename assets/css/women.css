@@ -1,0 +1,140 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--couleur-fond2);
+    font-family: Arial, sans-serif;
+    max-width: 1580px;
+    margin: auto;
+}
+
+/* En-tête */
+
+.entete {
+    display: grid;
+    grid-template-columns: 29% 71%;
+    align-items: end;
+    background-color: var(--couleur-fond);
+    min-height: var(--hauteur-header);
+}
+
+.logo {
+    width: 95px;
+}
+
+.entete h1 {
+    background-color: var(--couleur-fond3);
+    width: 210px;
+    padding: 15px;
+    margin: 0;
+    text-align: center;
+    font-size: 24px;
+    font-weight: normal;
+    border-radius: var(--arrondi-petit);
+}
+
+/* Les deux parties de la page */
+
+.page-women {
+    display: grid;
+    grid-template-columns: 29% 71%;
+}
+
+/* Menu des catégories */
+
+.categories {
+    background-color: var(--couleur-principale);
+}
+
+.categories h2 {
+    background-color: var(--couleur-fond);
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+    font-size: 26px;
+    font-weight: normal;
+}
+
+.categories ul {
+    list-style: none;
+    padding-left: 60px;
+    padding-right: 20px;
+}
+
+.categories li {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+/* Catalogue */
+
+.catalogue {
+    padding: 10px var(--espace-md);
+    min-width: 0;
+}
+
+/* Barre de recherche et icônes */
+
+.navigation, .search, .icones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search {
+    background-color: var(--couleur-input);
+    border-radius: var(--arrondi-petit);
+    width: 48%;
+    padding: 8px;
+}
+
+.search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background-color: transparent;
+}
+
+.search img, .langue, .icones img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.icones {
+    margin-left: auto;
+}
+
+/* Les 5 articles par ligne */
+
+.produits {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--espace-md);
+    margin-top: var(--espace-md);
+}
+
+.produit > img {
+    display: block;
+    width: 100%;
+    max-width: 163px;
+    aspect-ratio: 163 / 228;
+    object-fit: cover;
+    margin: auto;
+}
+
+.infos {
+    background-color: var(--couleur-input);
+    padding: var(--espace-xs);
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.infos p {
+    margin: 0;
+}
+
+
