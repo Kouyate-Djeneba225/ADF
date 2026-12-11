@@ -172,16 +172,48 @@ nav{
 }
 
 
+
+
 .article{
   display: flex;
   grid-template-columns: repeat( 4, 1fr) ;
   gap:var(--espace-md);
 }
 
-.object .img{
-  display: block;
+
+.products, div.article{
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 80px 100px;
+  position: static;
+  top: auto;
+  margin-top: 280px;
+  padding: 0 150px 0 100px;
+  font-size: 45px;
+}
+
+.object{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.object img{
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
 }
 
 .brand{
-  gap: var(--espace-md)
+  background: #E0BDDC;
+  width: 700px;
+  max-width: 100%;
+  margin-top: 30px;
+  padding: 30px;
+  font-size: 45px;
+}
+
+.brand p{
+  margin: 0;
 }

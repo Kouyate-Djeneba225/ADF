@@ -68,32 +68,152 @@
     </header>
 
 
+    
+<!-- ORGANISATION DE LA PAGE -->
+<div class="page-layout">
+
     <!-- BARRE LATERALE -->
     <aside class="sidebar">
-
-  <ul>
-    <li><a href="index.html">Dashboard</a></li>
-    <li><a href="gestion-produits.html">Products</a></li>
-    <li><a href="gestion-categories.html">Categories</a></li>
-    <li><a href="gestion-commandes.html">Orders</a></li>
-    <li><a href="gestion-clients.html">Customers</a></li>
-    <li><a href="gestion-stocks.html">Inventory Management</a></li>
-    <li><a href="statistiques.html">Statistics</a></li>
-    <li><a href="parametres.html">Settings</a></li>
-</ul>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="gestion-produits.html">Products</a></li>
+            <li><a href="gestion-categories.html">Categories</a></li>
+            <li><a href="gestion-commandes.html">Orders</a></li>
+            <li><a href="gestion-clients.html">Customers</a></li>
+            <li><a href="gestion-stocks.html">Inventory Management</a></li>
+            <li><a href="statistiques.html">Statistics</a></li>
+            <li><a href="parametres.html">Settings</a></li>
+            <li class="logout"><a href="#">Déconnexion</a></li>
+        </ul>
     </aside>
-
 
     <!-- CONTENU PRINCIPAL -->
     <main class="main-content">
 
-       <h1>Hello, Administrator!</h1>
+        <!-- BIENVENUE -->
+        <section class="welcome">
+            <h1>Hello, Administrator!</h1>
+            <p>Welcome to your management dashboard. Find all your store's activities here.</p>
+        </section>
 
-        <p>
-           Welcome to your management dashboard. Find all your store's activities here.
-        </p>
+        <!-- CARTES STATISTIQUES -->
+        <section class="statistics">
+
+            <article class="stat-card">
+                <h3>Produits</h3>
+                <img src="assets/img/téléchargement.png" alt="Produits">
+                <strong>248</strong>
+                <p>Produits au catalogue</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Commandes</h3>
+                <img src="assets/img/sacs.png" alt="Commandes">
+                <strong>56</strong>
+                <p>Commandes enregistrées</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Clients</h3>
+                <img src="assets/img/homme.jpg" alt="Clients">
+                <strong>132</strong>
+                <p>Clients inscrits</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Ventes</h3>
+                <img src="assets/img/portefeuil.png" alt="Ventes">
+                <strong>2450</strong>
+                <p>Chiffre d'affaires</p>
+            </article>
+
+        </section>
+
+        <!-- COMMANDES ET ALERTES -->
+        <section class="dashboard-content">
+
+            <article class="orders panel">
+                <h2>Dernières commandes</h2>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Commande</th>
+                                <th>Client</th>
+                                <th>Montant</th>
+                                <th>Statut</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>CMD001</td>
+                                <td>Djeneba</td>
+                                <td>150 €</td>
+                                <td><span class="status pending">En attente</span></td>
+                            </tr>
+                            <tr>
+                                <td>CMD002</td>
+                                <td>Fatima</td>
+                                <td>120 €</td>
+                                <td><span class="status shipped">Expédiée</span></td>
+                            </tr>
+                            <tr>
+                                <td>CMD003</td>
+                                <td>Assya</td>
+                                <td>100 €</td>
+                                <td><span class="status delivered">Livrée</span></td>
+                            </tr>
+                            <tr>
+                                <td>CMD004</td>
+                                <td>Asma</td>
+                                <td>250 €</td>
+                                <td><span class="status pending">En attente</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+
+            <article class="stock-alerts panel">
+                <h2>Alertes de stock</h2>
+
+                <div class="product-alert">
+                    <img src="assets/img/habit 1.jpg" alt="T-shirt blanc">
+                    <div class="product-info">
+                        <h3>T-shirt blanc</h3>
+                        <p>Homme - Taille M</p>
+                        <span>2 articles restants</span>
+                    </div>
+                </div>
+
+                <div class="product-alert">
+                    <img src="assets/img/habit 2.jpg" alt="Sweat bleu">
+                    <div class="product-info">
+                        <h3>Sweat bleu</h3>
+                        <p>Enfant - Taille XL 1 ans</p>
+                        <span>1 article restant</span>
+                    </div>
+                </div>
+
+                <div class="product-alert">
+                    <img src="assets/img/robe 1.png" alt="Mini robe crochet">
+                    <div class="product-info">
+                        <h3>Mini robe crochet</h3>
+                        <p>Femme - Taille L</p>
+                        <span>1 article restant</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
 
     </main>
+</div>
+</body>
+</html>
+
 
 </body>
 </html>
